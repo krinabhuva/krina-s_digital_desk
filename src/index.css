@@ -1,0 +1,59 @@
+:root{--paper:#f3ecdf;--ink:#24201d;--red:#7d1f27;--line:#24201d33}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");color:var(--ink);font:1.05rem/1.65 'Bricolage Grotesque',system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--red);text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+img{display:block;max-width:100%}
+header{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:1rem 5vw;background:var(--paper);border-bottom:1px solid var(--line)}
+.logo{font-weight:700;text-decoration:none;color:var(--ink)}nav{display:flex;gap:1.4rem}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--red)}
+.menu{display:none;font:inherit;background:none;border:1px solid var(--ink);color:var(--ink);padding:.4rem .9rem}
+main{max-width:1180px;margin:auto;padding:0 5vw}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:4rem;align-items:center;padding:4rem 0 5rem}
+h1{font-size:clamp(4rem,12vw,9.5rem);line-height:.86;letter-spacing:-.04em;margin-bottom:2rem}
+h1 em{display:block;font:italic 400 1.08em/.95 'Instrument Serif',Georgia,serif;color:var(--red)}
+.role{font-weight:700;margin-bottom:.5rem}.hero p{max-width:34rem}
+.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 68%;border:1px solid var(--ink);box-shadow:14px 14px 0 var(--red)}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{border:1px solid var(--ink);padding:.75rem 1.3rem;color:var(--ink);text-decoration:none;transition:.2s}
+.btn:hover,.solid{background:var(--red);border-color:var(--red);color:var(--paper)}.solid:hover{background:var(--ink)}
+section{padding:4.5rem 0;border-top:1px solid var(--ink)}
+h2{font:400 clamp(2.6rem,6vw,4.5rem)/1 'Instrument Serif',Georgia,serif;margin-bottom:2.5rem}
+h2 small{font:700 1rem 'Bricolage Grotesque',sans-serif;color:var(--red);margin-right:1rem;vertical-align:top}
+h3{font-size:1.45rem;line-height:1.25}
+.split{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start}
+figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--ink)}figcaption{font:italic 1.2rem 'Instrument Serif',serif;margin-top:.6rem}
+.lead{font-size:1.45rem;max-width:36rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem;padding:1.8rem 0;border-top:1px solid var(--line)}
+.row ul:not(.tags){padding-left:1.1rem;margin:.6rem 0}.row p{margin-bottom:.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none}.tags li{border:1px solid var(--line);padding:.15rem .7rem}
+.more{list-style:none}.more li{display:grid;grid-template-columns:1fr 2fr;gap:2rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.mail{display:inline-block;margin-top:1.5rem;font:italic clamp(1.7rem,5vw,3.5rem) 'Instrument Serif',serif}
+footer{border-top:1px solid var(--ink);padding:2rem 0}
+@media(max-width:850px){.menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:1rem 5vw;border-bottom:1px solid var(--ink)}nav.open{display:flex}
+.hero,.split,.row,.more li{grid-template-columns:minmax(0,1fr);gap:1rem}.hero{gap:3rem;padding-top:2.5rem}.portrait{max-width:420px;width:calc(100% - 14px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+:root{--cocoa:#4a1c1c;--card:#fbf6ea}
+.cover{min-height:calc(100vh - 4.5rem);margin:0 calc(50% - 50vw);display:grid;place-items:center;padding:2rem 1rem;
+ background:radial-gradient(ellipse at center,#e9838366,transparent 65%) 0 0/220px 320px,#6d1a22}
+.card{width:min(440px,100%);background:var(--card);border:2px solid var(--ink);outline:8px solid #fbf6ea55;padding:2.5rem 2rem}
+h1{font-size:clamp(2.6rem,9vw,3.6rem);line-height:1;letter-spacing:-.03em;margin-bottom:1rem}
+h1 em{font-size:1em;color:var(--red)}
+.card ol{list-style:none;margin-top:1.5rem}.card li a{display:flex;align-items:baseline;gap:.5rem;padding:.2rem 0;color:var(--ink);text-decoration:none}
+.card i{flex:1;border-bottom:2px dotted var(--line)}.card a:hover{color:var(--red);font-weight:700}
+.hero{gap:0 2rem;grid-template-columns:1.1fr .9fr;padding:3rem 0 4rem;align-items:end}
+.copy{align-self:center;padding-bottom:2rem}
+.pill{display:inline-block;border:2px solid var(--cocoa);border-radius:8px;padding:.2rem 1.2rem}
+.hero .big{font-size:clamp(3.5rem,10vw,7.5rem);font-weight:700;line-height:1.05;letter-spacing:-.04em;color:var(--cocoa)}
+.quote{position:relative;border:2px solid #4a1c1c44;border-radius:16px;background:var(--card);padding:1.4rem;margin-top:1rem}
+.quote::before{content:"✓";position:absolute;top:-18px;left:-14px;width:38px;height:38px;border-radius:50%;background:var(--cocoa);color:var(--card);display:grid;place-items:center}
+.person{align-self:end;background:radial-gradient(circle at 50% 65%,#d9939366 0 55%,transparent 56%)}
+.person img{margin:auto;max-height:640px;width:auto}
+.bar{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;background:var(--cocoa);color:var(--card);padding:1rem 1.5rem;border-radius:0 40px 0 40px;position:relative}
+.bar a{background:var(--card);color:var(--cocoa);padding:.4rem 1.2rem;border-radius:99px;text-decoration:none;font-weight:700}
+.statement{font:400 clamp(1.6rem,3.2vw,2.5rem)/1.35 'Instrument Serif',serif;max-width:52rem}
+#experience .split{grid-template-columns:1.25fr 1fr;align-items:center}
+#experience figure{background:#fff;padding:12px 12px 8px;box-shadow:12px 14px 0 var(--cocoa);transform:rotate(-2deg);transition:transform .3s}
+#experience figure:hover{transform:none}
+.job{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:1.8rem}.job ul{padding-left:1.1rem;margin-top:.8rem}
+@media(max-width:850px){.hero,#experience .split{grid-template-columns:minmax(0,1fr)}.copy{padding-bottom:0}.person img{max-height:480px;max-width:100%}#experience .split{gap:2.5rem}}
